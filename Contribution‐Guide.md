@@ -2,7 +2,8 @@
 
 ---
 
-**Table of Contents**
+## **Table of Contents**
+
 - [Scope](#scope)
 - [Code of Conduct](#code-of-conduct)
 - [Before You Start](#before-you-start)
@@ -15,37 +16,46 @@
 - [Testing](#testing)
 - [Linting & Formatting](#linting--formatting)
 
-**Scope**
+## **Scope**
+
 TBD
 
-Code of Conduct
----------------
+## Code of Conduct
+
 TBD
 
-##Before You Start
+## Before You Start
+
 TBD
 
-### environment setup
+## environment setup
+
 TBD
 
-####Repository Structure
+##Repository Structure
+
 TBD
 
-**Issue Workflow**:
+## Issue Workflow:
+
 TBD
 
 ## Feature Requests & RFCs!
+
 TBD
 
 ## Branching & commit conventions
+
 TBD
 
 ### Development workflow
+
 TBD
 
-Testing
-------
+## Testing
+
 TBD
 
 ## Linting & Formatting 🚀
+
 TBD
